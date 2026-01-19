@@ -2,6 +2,8 @@
 
 A Chrome extension that automatically downvotes Disqus comments on `horriblepp.info` based on user-defined display names, profile handles, and optional keywords.
 
+Looking for the Firefox version? [Get it here](https://github.com/therageguy/maricar-autodownvoter-extension-firefox).
+
 ## Features
 
 - **Automated Downvoting**: Automatically clicks the downvote button on comments matching your criteria.
